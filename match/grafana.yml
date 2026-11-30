@@ -212,6 +212,8 @@ matches:
     replace: "Grafanista"
   - trigger: ";dj"
     replace: "Defiant Jazz"
+  - trigger: ";tdji"
+    replace: "The Defiant Jazz Incident"
   - trigger: ";champ"
     replace: "Grafana Champions"
   - trigger: ";og"
