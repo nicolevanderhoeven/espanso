@@ -64,6 +64,8 @@ matches:
     replace: "https://github.com/"
   - trigger: ";ghub"
     replace: "GitHub"
+  - trigger: ";hf"
+    replace: "Hugging Face"
   - trigger: ";link"
     replace: "LinkedIn"
   - trigger: ";otel"
