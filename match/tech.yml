@@ -66,6 +66,8 @@ matches:
     replace: "GitHub"
   - trigger: ";hf"
     replace: "Hugging Face"
+  - trigger: ";sf"
+    replace: "Stockfish"
   - trigger: ";link"
     replace: "LinkedIn"
   - trigger: ";otel"
